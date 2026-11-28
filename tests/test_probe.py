@@ -143,15 +143,17 @@ class TestState(TestCase):
 
 	def test_no_samples_flag_keeps_history_but_adds_nothing(self):
 		# used on runners that can't reach every server
-		seed = {"samples": {"valve": [[1789000000, 4]]}}
+		recent = int((datetime.now(timezone.utc) - timedelta(days=1)).timestamp())
+		seed = {"samples": {"valve": [[recent, 4]]}}
 		r = run_probe(self.tmp, {"valve": [{"address": "1.1.1.1:27015", "protocol": 49}]},
 			fixture={"1.1.1.1:27015": dict(LIVE_XASH, gamedir="valve", numcl=9)},
 			state=seed, extra_args=["--no-samples"])
-		self.assertEqual(r.state()["samples"]["valve"], [[1789000000, 4]])
+		self.assertEqual(r.state()["samples"]["valve"], [[recent, 4]])
 		self.assertEqual(r.published("valve"), ["ip 1.1.1.1:27015"])
 
 	def test_samples_recorded_without_the_flag(self):
-		seed = {"samples": {"valve": [[1789000000, 4]]}}
+		recent = int((datetime.now(timezone.utc) - timedelta(days=1)).timestamp())
+		seed = {"samples": {"valve": [[recent, 4]]}}
 		r = run_probe(self.tmp, {"valve": [{"address": "1.1.1.1:27015", "protocol": 49}]},
 			fixture={"1.1.1.1:27015": dict(LIVE_XASH, gamedir="valve", numcl=9)},
 			state=seed)

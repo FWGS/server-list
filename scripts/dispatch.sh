@@ -1,7 +1,9 @@
 #!/bin/sh
 #
 # Triggers the publish workflow, since GitHub's scheduled cron skips most runs.
-# Once an hour the run goes to Blacksmith, which reaches servers GitHub can't.
+# Each run goes to a randomly picked GitHub runner, so every network they sit in
+# gets its turn. Once an hour the run goes to Blacksmith instead, which reaches
+# servers GitHub can't.
 #
 # Usage: scripts/dispatch.sh --install  (as the user logged in with `gh`;
 # re-run whenever the checkout moves)
@@ -60,7 +62,7 @@ if [ "${1:-}" = --install ]; then
 fi
 
 REPO="${REPO:-FWGS/server-list}"
-DEFAULT_RUNNER="${DEFAULT_RUNNER:-ubuntu-slim}"
+GITHUB_RUNNERS="${GITHUB_RUNNERS:-ubuntu-slim ubuntu-24.04-arm macos-latest macos-26-intel}"
 BLACKSMITH_RUNNER="${BLACKSMITH_RUNNER:-blacksmith-2vcpu-ubuntu-2404-arm}"
 # seconds between Blacksmith runs; must stay well inside probe.py --grace-hours
 BLACKSMITH_INTERVAL="${BLACKSMITH_INTERVAL:-3600}"
@@ -77,7 +79,8 @@ case "$last" in
 	'' | *[!0-9]*) last=0 ;;
 esac
 
-runner="$DEFAULT_RUNNER"
+# unquoted on purpose, the list is split into words
+runner=$(shuf -n 1 -e $GITHUB_RUNNERS)
 if [ "$((now - last))" -ge "$BLACKSMITH_INTERVAL" ]; then
 	runner="$BLACKSMITH_RUNNER"
 fi

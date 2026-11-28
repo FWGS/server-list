@@ -12,6 +12,9 @@ on:
         default: ubuntu-slim
         options:
           - ubuntu-slim
+          - ubuntu-24.04-arm
+          - macos-latest
+          - macos-26-intel
           - blacksmith-2vcpu-ubuntu-2404-arm
 
 # Serialize runs; never cancel an in-flight probe (the last writer wins).
@@ -35,10 +38,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          case "$(uname -m)" in
-            x86_64)  target=x86_64-unknown-linux-gnu ;;
-            aarch64) target=aarch64-unknown-linux-gnu ;;
-            *) echo "::error::no xash3d-query build for $(uname -m)"; exit 1 ;;
+          case "$(uname -s)-$(uname -m)" in
+            Linux-x86_64)  target=x86_64-unknown-linux-gnu ;;
+            Linux-aarch64) target=aarch64-unknown-linux-gnu ;;
+            Darwin-arm64)  target=aarch64-apple-darwin ;;
+            Darwin-x86_64) target=x86_64-apple-darwin ;;
+            *) echo "::error::no xash3d-query build for $(uname -sm)"; exit 1 ;;
           esac
           mkdir -p .xash3d-master
           cd .xash3d-master
@@ -52,9 +57,11 @@ jobs:
       - name: Seed previous probe state
         run: |
           mkdir -p output
+          # not ${var,,}: macos runners only have bash 3.2
+          owner=$(echo "$GITHUB_REPOSITORY_OWNER" | tr '[:upper:]' '[:lower:]')
           # fall back to an empty state if broken
           curl -fsSL --retry 3 -o output/state.json \
-            "https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY##*/}/state.json" \
+            "https://${owner}.github.io/${GITHUB_REPOSITORY##*/}/state.json" \
             || echo '{}' > output/state.json
 
       - name: Probe servers
