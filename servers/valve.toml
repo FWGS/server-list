@@ -75,9 +75,14 @@ protocol = 48
 contact  = "telegram:@arsongear"
 host     = "WINCOR HEADquarTERS!"
 
-
 [[server]]
 address  = "82.146.32.88:27015"
 protocol = 49
 contact  = "telegram:@arjanov"
 host     = "Батя в катке | Xash3D HLDM"
+
+[[server]]
+address  = "195.20.109.104:27015"
+protocol = 48
+contact  = "acrkizzy16@gmail.com"
+host     = "[GB] -|[KCD]|- A Bloody Mess"
