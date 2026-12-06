@@ -312,3 +312,9 @@ address  = "2.59.181.187:33156"
 protocol = 48
 contact  = "telegram:@serjanbey777"
 host     = "[TR] NxYFLuX Official Pro Public #2027"
+
+[[server]]
+address  = "cs.valineagu.com:27015"
+protocol = 48
+contact  = "fspecii@gmail.com"
+host     = "Vali CS 1.6 | Respawn | Bots"
