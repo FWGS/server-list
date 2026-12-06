@@ -1,0 +1,87 @@
+probing 76 servers across 8 gamedirs  (timeout=6s, grace=48.0h)
+  [-]      cstrike  by.ctymc.cn:20977  silent (last seen 76.9h ago)
+  [-]      cstrike  by.ctymc.cn:20916  silent (last seen 76.9h ago)
+  [+]      cstrike  119.91.201.9:27015  ping=261.759ms  players=3
+  [+]      cstrike  167.235.7.101:27015  ping=137.639ms  players=0
+  [+]      cstrike  185.189.167.10:27015  ping=153.341ms  players=0
+  [+]      cstrike  188.212.103.154:27015  ping=130.312ms  players=6
+  [+]      cstrike  163.52.128.130:27015  ping=232.839ms  players=1
+  [-]      cstrike  217.154.211.69:27025  silent (last seen 2041.4h ago)
+  [+]      cstrike  51.91.249.12:27015  ping=86.923ms  players=2
+  [+]      cstrike  51.91.249.12:27016  ping=90.63ms  players=1
+  [-]      cstrike  72.60.130.39:27015  silent (last seen 1159.8h ago)
+  [+]      cstrike  82.77.209.165:27015  ping=126.045ms  players=4
+  [+]      cstrike  82.77.209.92:27015  ping=125.739ms  players=4
+  [+]      cstrike  82.77.209.95:27015  ping=126.473ms  players=2
+  [+]      cstrike  82.77.209.96:27015  ping=128.509ms  players=0
+  [+]      cstrike  89.207.221.227:27015  ping=172.502ms  players=7
+  [+]      cstrike  186.19.63.56:27015  ping=155.445ms  players=2
+  [+]      cstrike  5.196.165.2:27015  ping=88.546ms  players=12
+  [+]      cstrike  131.196.196.196:27020  ping=115.819ms  players=32
+  [-]      cstrike  136.110.10.31:27015  silent (last seen 1806.3h ago)
+  [-]      cstrike  168.222.251.98:6610  silent
+  [-]      cstrike  168.222.251.98:4728  silent
+  [-]      cstrike  193.111.78.158:27015  silent
+  [-]      cstrike  89.221.220.61:27017  silent (last seen 376.0h ago)
+  [+]      cstrike  104.234.65.245:27300  ping=116.243ms  players=9
+  [-]      cstrike  131.196.199.248:27015  silent (last seen 1245.8h ago)
+  [-]      cstrike  178.63.182.108:5606  silent
+  [+]      cstrike  9950x.mc5173.cn:27018 -> 202.189.9.244:27018  ping=299.468ms  players=1
+  [-]      cstrike  91.151.88.240:27015  silent (last seen 2068.3h ago)
+  [-]      cstrike  132.243.253.240:2253  silent
+  [+]      cstrike  81.181.244.5:27015  ping=97.65ms  players=10
+  [-]      cstrike  185.84.160.19:27015  silent (last seen 1284.2h ago)
+  [-]      cstrike  185.84.160.19:27119  silent (last seen 1284.2h ago)
+  [-]      cstrike  185.84.160.19:27215  silent (last seen 1284.2h ago)
+  [-]      cstrike  94.156.11.186:27020  silent (last seen 1158.3h ago)
+  [+]      cstrike  89.39.161.172:27015  ping=114.476ms  players=6
+  [+]      cstrike  177.54.201.194:27015  ping=127.714ms  players=0
+  [+]      cstrike  177.54.201.194:27016  ping=125.664ms  players=0
+  [+]      cstrike  177.54.201.194:27017  ping=129.883ms  players=1
+  [+]      cstrike  177.54.201.194:27018  ping=127.672ms  players=0
+  [+]      cstrike  177.54.201.194:27019  ping=125.642ms  players=0
+  [+]      cstrike  177.54.201.194:27020  ping=126.061ms  players=0
+  [+]      cstrike  177.54.201.194:27021  ping=124.307ms  players=0
+  [+]      cstrike  177.54.201.194:27022  ping=125.799ms  players=0
+  [+]      cstrike  177.54.201.194:27023  ping=125.69ms  players=0
+  [+]      cstrike  177.54.201.194:27024  ping=126.677ms  players=0
+  [+]      cstrike  16.170.223.249:27015  ping=105.953ms  players=0
+  [+]      cstrike  42.194.208.166:27015  ping=251.851ms  players=19
+  [+]      cstrike  89.42.132.204:27015  ping=131.331ms  players=14
+  [+]      cstrike  51.77.33.55:27021  ping=115.213ms  players=1
+  [+]      cstrike  89.144.35.150:27015  ping=87.745ms  players=2
+  [-]      cstrike  176.118.222.43:27016  silent (last seen 271.4h ago)
+  [-]      cstrike  176.118.222.43:27017  silent (last seen 263.8h ago)
+  [~]      cstrike  2.59.181.187:33156  silent now, last seen 2.3h ago (grace)
+  -> output/v1/servers/cstrike  (35 published)
+  [-]        czero  89.221.220.61:27018  silent (last seen 376.0h ago)
+  -> output/v1/servers/czero  (0 published)
+  [-]    diffusion  2.56.177.172:27015  silent
+  [-]    diffusion  84.22.154.218:27016  silent (last seen 2466.4h ago)
+  -> output/v1/servers/diffusion  (0 published)
+  [-]          dmc  89.221.220.61:27020  silent (last seen 376.0h ago)
+  -> output/v1/servers/dmc  (0 published)
+  [-]          dod  89.221.220.61:27022  silent (last seen 376.0h ago)
+  -> output/v1/servers/dod  (0 published)
+  [-]      gearbox  89.221.220.61:27019  silent (last seen 376.0h ago)
+  -> output/v1/servers/gearbox  (0 published)
+  [+]          tfc  ganymede.workbench.network:27018 -> 135.181.160.44:27018  ping=150.859ms  players=0
+  [-]          tfc  89.221.220.61:27021  silent (last seen 376.0h ago)
+  -> output/v1/servers/tfc  (1 published)
+  [+]        valve  halflife.hasanmerkit.com:27015 -> 104.239.127.57:27015  ping=132.25ms  players=3
+  [-]        valve  51.91.249.12:27017  silent (last seen 315.3h ago)
+  [-]        valve  2.26.26.83:27015  silent (last seen 1017.6h ago)
+  [~]        valve  94.138.138.9:27015  silent now, last seen 0.6h ago (grace)
+  [~]        valve  94.138.138.9:27016  silent now, last seen 0.6h ago (grace)
+  [~]        valve  94.138.138.9:27017  silent now, last seen 0.6h ago (grace)
+  [-]        valve  45.154.199.157:27015  silent (last seen 1152.0h ago)
+  [-]        valve  45.154.199.157:27016  silent (last seen 1152.0h ago)
+  [-]        valve  89.221.220.61:27016  silent (last seen 376.0h ago)
+  [~]        valve  72.34.103.90:27015  silent now, last seen 43.6h ago (grace)
+  [-]        valve  57.129.154.247:27015  silent (last seen 1261.7h ago)
+  [-]        valve  play.agcs.2bd.net:27015  silent (last seen 1352.3h ago)
+  [+]        valve  82.67.199.14:27015  ping=95.908ms  players=0
+  [+]        valve  82.146.32.88:27015  ping=179.145ms  players=0
+  -> output/v1/servers/valve  (7 published)
+  -> output/v1/gamedirs
+done: 38 responded, 5 kept by grace, 0 pruned from state, 0 old samples dropped
