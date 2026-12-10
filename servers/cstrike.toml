@@ -48,11 +48,19 @@ host     = "[CSVR] Classic CS 1.6 VR Server"
 address  = "51.91.249.12:27015"
 protocol = 49
 host     = "[Lemita]:: CSDM (t.me/lemita_project)"
+contact  = "t.me/lemita_project"
+
+[[server]]
+address  = "51.91.249.12:27019"
+protocol = 49
+host     = "[Lemita]:: Dust2 Only"
+contact  = "t.me/lemita_project"
 
 [[server]]
 address  = "51.91.249.12:27016"
 protocol = 49
 host     = "[Lemita]:: TeamPlay"
+contact  = "t.me/lemita_project"
 
 [[server]]
 address  = "72.60.130.39:27015"
