@@ -39,6 +39,9 @@ scripts/
 output. They live only in this repository, so the contact address is visible
 to maintainers but never to end users.
 
+PRs are reviewed by hand, in batches, and it takes about a week for yours to
+be processed. Please be patient.
+
 ### Contribution policy
 
 - **No spammy, abusive, or hostile servers.** Reskinned ad farms, servers
