@@ -109,7 +109,7 @@ host     = "^3GM ^1Zombie ^2Meat ^55.0 ^6| Free Hook,VIP Qqun:622456398"
 
 # Added on 2026-06-06 from a follow-up master dump
 [[server]]
-address  = "186.19.63.56:27015"
+address  = "186.19.153.120:27015"
 protocol = 49
 contact  = "vladimiro75@gmail.com"
 host     = "[ARG] Counter-Strike 1.6 Server +Bots"
