@@ -1,24 +1,16 @@
 # Auto-populated on 2026-06-05 from old UDP master snapshots
 
 [[server]]
-address  = "106.13.232.83:27015"
+address  = "by.ctymc.cn:20977"
 protocol = 49
+contact  = "1033341124@qq.com"
 host     = "[XXH] Zombie Crisis"
 
 [[server]]
-address  = "106.13.232.83:27016"
+address  = "by.ctymc.cn:20916"
 protocol = 49
+contact  = "1033341124@qq.com"
 host     = "[XXH] CSDM:FFA Qqun:434673380"
-
-[[server]]
-address  = "119.29.13.60:27015"
-protocol = 49
-host     = "[Sanf] Zombie Shelter (Days:1)"
-
-[[server]]
-address  = "119.45.252.164:27015"
-protocol = 49
-host     = "[CN-G8] OLD PUBLIC Q：745991186"
 
 [[server]]
 address  = "119.91.201.9:27015"
@@ -31,29 +23,21 @@ protocol = 49
 host     = "[FFA] Empty Protocol [CSDM]"
 
 [[server]]
-address  = "175.178.163.250:27020"
-protocol = 49
-host     = "CN.YsYTo 8v8 Qqun:370031524"
-
-[[server]]
-address  = "175.178.163.250:27021"
-protocol = 49
-host     = "CN.YsYTo AWP Qqun:370031524"
-
-[[server]]
 address  = "185.189.167.10:27015"
 protocol = 49
 host     = "r2d2 [yapb/arm64]"
 
 [[server]]
 address  = "188.212.103.154:27015"
-protocol = 49
+protocol = 48
+contact  = "contact@dinscurt.com"
 host     = "* BIO.DINSCURT.COM | Zombie-Strike"
 
 [[server]]
-address  = "193.111.77.184:27031"
-protocol = 49
-host     = "[TR] Temel v2"
+address  = "163.52.128.130:27015"
+protocol = 48
+contact  = "contact@dinscurt.com"
+host     = "* BIO.DINSCURT.COM | Zombie Infection | Asia"
 
 [[server]]
 address  = "217.154.211.69:27025"
@@ -63,12 +47,20 @@ host     = "[CSVR] Classic CS 1.6 VR Server"
 [[server]]
 address  = "51.91.249.12:27015"
 protocol = 49
+contact  = "t.me/lemita_project"
 host     = "[Lemita]:: CSDM (t.me/lemita_project)"
 
 [[server]]
 address  = "51.91.249.12:27016"
 protocol = 49
+contact  = "t.me/lemita_project"
 host     = "[Lemita]:: TeamPlay"
+
+[[server]]
+address  = "51.91.249.12:27019"
+protocol = 49
+host     = "[Lemita]:: Dust2 Only"
+contact  = "t.me/lemita_project"
 
 [[server]]
 address  = "72.60.130.39:27015"
@@ -77,17 +69,17 @@ host     = "[IceEyes] CLASSIC PUBLIC (rank / vip system)"
 
 [[server]]
 address  = "82.77.209.165:27015"
-protocol = 49
+protocol = 48
 host     = "# LastCS.RO GunGame~AntiCheat~2xJump~SpawnProtect~1000FPS"
 
 [[server]]
 address  = "82.77.209.92:27015"
-protocol = 49
+protocol = 48
 host     = "# LastCS.RO Respawn~AntiCheat~2xJump~SpawnProtect~1000FPS"
 
 [[server]]
 address  = "82.77.209.95:27015"
-protocol = 49
+protocol = 48
 host     = "# LastCS.RO Zombie Swarm Defense~Knockback~Leap~1000FPS"
 
 [[server]]
@@ -100,13 +92,6 @@ address  = "89.207.221.227:27015"
 protocol = 49
 host     = "[CSVR] Noname Server"
 
-[[server]]
-address  = "47.96.116.126:27015"
-protocol = 49
-host     = "^3GM ^1Zombie ^2Meat ^55.0 ^6| Free Hook,VIP Qqun:622456398"
-
-
-
 # Added on 2026-06-06 from a follow-up master dump
 [[server]]
 address  = "186.19.153.120:27015"
@@ -116,7 +101,8 @@ host     = "[ARG] Counter-Strike 1.6 Server +Bots"
 
 [[server]]
 address  = "5.196.165.2:27015"
-protocol = 49
+protocol = 48
+contact  = "t.me/czarintax"
 host     = "OLD SCHOOL CS"
 
 [[server]]
@@ -126,7 +112,229 @@ contact  = "tobiascarlossoares@gmail.com, discord:yukihira9319"
 host     = "Fantasy Gaming | Zombie Escape | FreeVIP+CSO+Events"
 
 [[server]]
+address  = "136.110.10.31:27015"
+protocol = 49
+contact  = "t.me/moha_kun , discord: mohmemes.dz"
+host     = "CloverXD | Zombie Escape Mod [ViP | XP | CSO]"
+
+[[server]]
 address  = "168.222.251.98:6610"
 protocol = 48
 contact  = "tilinasowaza5@gmail.com"
 host     = "Zombie Plague 4.3 Peru"
+
+[[server]]
+address  = "168.222.251.98:4728"
+protocol = 48
+contact  = "dark17780@gmail.com"
+host     = "Zombie Escape"
+
+[[server]]
+address = "193.111.78.158:27015"
+protocol = 49
+contact = "barkinayaz9@gmail.com"
+host = "[AYZ]Zombie Escape Reborn"
+
+[[server]]
+address  = "89.221.220.61:27017"
+contact  = "info@goldsrc.one"
+protocol = 48
+host     = "[GoldSrc.one] CrossPlay (register at discord.goldsrc.one)"
+
+[[server]]
+address = "104.234.65.245:27300"
+protocol = 48 
+contact = "csnightkillers@gmail.com, discord:gelado710_, discord:hevy7229"
+host = "[NIGHT KILLERS] | ZOMBIE PLAGUE | XP-LEVEL-FPS"
+
+[[server]]
+address  = "131.196.199.248:27015"
+protocol = 48
+contact  = "matheus.rondine@terra.com.br"
+host     = "zS.TeaM"
+
+[[server]]
+address = "178.63.182.108:5606"
+protocol = 48
+contact = "nsabkelkiyed@gmail.com"
+host = "Zombie Biohazard 6.3 [FREE VIP] + [Level Bank]"
+
+[[server]]
+address  = "9950x.mc5173.cn:27018"
+protocol = 48
+contact  = "1041936439@qq.com"
+host     = "Zombie Nightmare v1.0"
+
+[[server]]
+address  = "91.151.88.240:27015"
+protocol = 48
+contact  = "satinthebox@gmail.com"
+host   = "Dark Professional | Zombie Escape Updated! | FreeVIP+BOSS+Event"
+
+[[server]]
+address  = "132.243.253.240:2253"
+protocol = 48
+contact  = "rimage2024@gmail.com"
+host   = "the liche family | Zombie escape "
+
+[[server]]
+address = "81.181.244.5:27015"
+protocol = 48
+contact = "info@csomod.com"
+host = "[ZOMBIES]+[CSO MOD] [#1] CSOMOD.COM [since 2012]"
+
+[[server]]
+address  = "185.84.160.19:27015"
+protocol = 49
+contact  = "https://discord.gg/UzvgdvZ5Wy"
+host   = "Counter Strike Advanced Edition Classic"
+
+[[server]]
+address  = "185.84.160.19:27119"
+protocol = 49
+contact  = "https://discord.gg/UzvgdvZ5Wy"
+host   = "Counter Strike Advanced Edition Team DeathMatch"
+
+[[server]]
+address  = "185.84.160.19:27215"
+protocol = 49
+contact  = "https://discord.gg/UzvgdvZ5Wy"
+host   = "Counter Strike Advanced Edition DeathMatch"
+
+[[server]]
+address  = "94.156.11.186:27020"
+protocol = 48
+contact  = "Discord: vx.moha"
+host   = "Venom Xtreme | Zombie Escape | Naruto Shippuden"
+
+[[server]]
+address  = "89.39.161.172:27015"
+protocol = 48
+contact  = "matheus.rondine@terra.com.br"
+host     = "zS.TeaM zM"
+
+[[server]]
+address = "177.54.201.194:27015"
+protocol = 48
+contact = "servers@gamecs.com.br"
+host = "GameCS - 4FUN"
+
+[[server]]
+address = "177.54.201.194:27016"
+protocol = 48
+contact = "servers@gamecs.com.br"
+host = "GameCS - PUG"
+
+[[server]]
+address = "177.54.201.194:27017"
+protocol = 48
+contact = "servers@gamecs.com.br"
+host = "GameCS - Deathmatch"
+
+[[server]]
+address = "177.54.201.194:27018"
+protocol = 48
+contact = "servers@gamecs.com.br"
+host = "GameCS - GunGame"
+
+[[server]]
+address = "177.54.201.194:27019"
+protocol = 48
+contact = "servers@gamecs.com.br"
+host = "GameCS - 4PRO"
+
+[[server]]
+address = "177.54.201.194:27020"
+protocol = 48
+contact = "servers@gamecs.com.br"
+host = "GameCS - Deathrun"
+
+[[server]]
+address = "177.54.201.194:27021"
+protocol = 48
+contact = "servers@gamecs.com.br"
+host = "GameCS - Surf"
+
+[[server]]
+address = "177.54.201.194:27022"
+protocol = 48
+contact = "servers@gamecs.com.br"
+host = "GameCS - SuperHero"
+
+[[server]]
+address = "177.54.201.194:27023"
+protocol = 48
+contact = "servers@gamecs.com.br"
+host = "GameCS - CPL"
+
+[[server]]
+address = "177.54.201.194:27024"
+protocol = 48
+contact = "servers@gamecs.com.br"
+host = "GameCS - ZOMBIE"
+
+[[server]]
+address = "16.170.223.249:27015"
+protocol = 48
+contact = "discord:blackwolf82929"
+host = "NECROHAZARD 1.0v"
+
+[[server]]
+address = "42.194.208.166:27015"
+protocol = 48
+contact = "zangyu01@qq.com"
+host = "脏鱼恐怖僵尸服-ZY Horror ZOMBIE"
+
+[[server]]
+address  = "89.42.132.204:27015"
+protocol = 48
+contact  = "marcudaniel1337@gmail.com"
+host   = "-[24/7]- CS.DANIELMARCU.COM -> CUSTOM MAPS"
+
+[[server]]
+address  = "51.77.33.55:27021"
+protocol = 48
+contact  = "CubicPioneer@member.fsf.org"
+host     = "Dustora Arena | Dust2 | EU"
+
+[[server]]
+address = "89.144.35.150:27015"
+protocol = 48
+contact = "akimarkovic711@gmail.com"
+host = "THUNDER [Zombie Escape | CSO | Fast DL | 1000+ FPS]"
+
+[[server]]
+address = "176.118.222.43:27016"
+protocol = 48
+contact = "kuro.street.inc@gmail.com"
+host = "Counter Zombie Mobile"
+
+[[server]]
+address = "176.118.222.43:27017"
+protocol = 48
+contact = "kuro.street.inc@gmail.com"
+host = "Counter Zombie Mobile"
+
+[[server]]
+address  = "2.59.181.187:33156"
+protocol = 48
+contact  = "telegram:@serjanbey777"
+host     = "[TR] NxYFLuX Official Pro Public #2027"
+
+[[server]]
+address  = "cs.valineagu.com:27015"
+protocol = 48
+contact  = "fspecii@gmail.com"
+host     = "Vali CS 1.6 | Respawn | Bots"
+
+[[server]]
+address  = "5.39.63.207:2111"
+protocol = 48
+contact  = "chaoukiref27@gmail.com"
+host     = ".::[17]::. ZOMBIE PLAGUE FREE VIP + HOOK SAVE AMMO"
+
+[[server]]
+address  = "based.pt:27015"
+protocol = 49
+contact  = "xmpp:bacalhau@based.pt"
+host   = "CLASSIC CS | based.pt"

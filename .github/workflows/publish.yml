@@ -1,11 +1,21 @@
 name: Probe and publish
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
   push:
     branches: [master, main]
   workflow_dispatch:
+    inputs:
+      runner:
+        description: >-
+          Runner label to probe from. Blacksmith's network reaches servers that GitHub's cannot, so a script sends a run there periodically to keep those entries inside the grace window.
+        type: choice
+        default: ubuntu-slim
+        options:
+          - ubuntu-slim
+          - ubuntu-24.04-arm
+          - macos-latest
+          - macos-26-intel
+          - blacksmith-2vcpu-ubuntu-2404-arm
 
 # Serialize runs; never cancel an in-flight probe (the last writer wins).
 concurrency:
@@ -17,8 +27,9 @@ permissions:
 
 jobs:
   publish:
-    # slim has everything we need and more, and it's super fast to setup
-    runs-on: ubuntu-slim
+    # slim has everything we need and more, and it's super fast to setup.
+    # Anything but a dispatch that says otherwise runs on GitHub.
+    runs-on: ${{ github.event.inputs.runner || 'ubuntu-slim' }}
     steps:
       - uses: actions/checkout@v6
 
@@ -27,11 +38,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          case "$(uname -s)-$(uname -m)" in
+            Linux-x86_64)  target=x86_64-unknown-linux-gnu ;;
+            Linux-aarch64) target=aarch64-unknown-linux-gnu ;;
+            Darwin-arm64)  target=aarch64-apple-darwin ;;
+            Darwin-x86_64) target=x86_64-apple-darwin ;;
+            *) echo "::error::no xash3d-query build for $(uname -sm)"; exit 1 ;;
+          esac
           mkdir -p .xash3d-master
           cd .xash3d-master
           gh release download continuous \
             --repo FWGS/xash3d-master \
-            --pattern '*x86_64-unknown-linux-gnu*'
+            --pattern "*${target}*"
           tar --use-compress-program=unzstd -xf xash3d-master-*.tar.zst
           chmod +x xash3d-query
           ./xash3d-query --version
@@ -39,12 +57,22 @@ jobs:
       - name: Seed previous probe state
         run: |
           mkdir -p output
+          # not ${var,,}: macos runners only have bash 3.2
+          owner=$(echo "$GITHUB_REPOSITORY_OWNER" | tr '[:upper:]' '[:lower:]')
           # fall back to an empty state if broken
           curl -fsSL --retry 3 -o output/state.json \
-            "https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY##*/}/state.json" \
+            "https://${owner}.github.io/${GITHUB_REPOSITORY##*/}/state.json" \
             || echo '{}' > output/state.json
 
       - name: Probe servers
+        env:
+          # a hack to contribute to samples only from blacksmith's VMs which can reach most of servers that GitHub VMs can't
+          #
+          # written as `!= ... && '--no-samples' || ''` on purpose: in an Actions expression `a && '' || b` always yields b, because the
+          # empty string is falsy, so the non-empty branch has to be first
+          SAMPLES: >-
+            ${{ github.event.inputs.runner != 'blacksmith-2vcpu-ubuntu-2404-arm'
+                && '--no-samples' || '' }}
         run: |
           set -o pipefail
           ./scripts/probe.py \
@@ -52,6 +80,7 @@ jobs:
             --sources ./servers \
             --output ./output \
             --grace-hours 48 \
+            $SAMPLES \
             2>&1 | tee ./output/probe.log
 
       - name: Force-push to gh-pages
