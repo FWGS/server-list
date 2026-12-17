@@ -338,3 +338,34 @@ address  = "based.pt:27015"
 protocol = 49
 contact  = "xmpp:bacalhau@based.pt"
 host   = "CLASSIC CS | based.pt"
+
+[[server]]
+address = "217.11.176.208:27015"
+protocol = 48
+contact = "t.me/original_leo"
+host = "CSARENA.TJ"
+
+[[server]]
+address = "217.11.176.208:2708"
+protocol = 48
+contact = "t.me/original_leo"
+host = "CSARENA.TJ"
+
+[[server]]
+address = "217.11.176.208:27016"
+protocol = 48
+contact = "t.me/original_leo"
+host = "CSARENA.TJ"
+
+[[server]]
+address = "217.11.176.208:27017"
+protocol = 48
+contact = "t.me/original_leo"
+host = "CSARENA.TJ"
+
+[[server]]
+address = "94.199.18.202:27015"
+protocol = 48
+contact = "t.me/original_leo"
+host = "CSARENA.TJ"
+
