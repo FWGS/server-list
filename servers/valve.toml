@@ -55,7 +55,7 @@ host     = "[GoldSrc.one] CrossPlay (register at discord.goldsrc.one)"
 address  = "72.34.103.90:27015"
 protocol = 49
 host     = "Disco_Wookie DM"
-contact  = "ajpcinc@gmail.com"
+contact  = "ajpcinc@gmail.com"https://github.com/FWGS/server-list/blob/main/servers/valve.toml
 
 [[server]]
 address  = "57.129.154.247:27015"
@@ -85,4 +85,10 @@ host     = "Батя в катке | Xash3D HLDM"
 address  = "195.20.109.104:27015"
 protocol = 48
 contact  = "acrkizzy16@gmail.com"
-host     = "[GB] -|[KCD]|- A Bloody Mess"
+host     = "[GB] -|[KCD]|- A BLOODY MESS"
+
+[[server]]
+address  = "147.185.221.220:58038"
+protocol = 48
+contact  = "acrkizzy16@gmail.com"
+host     = "-|[KCD]|- MOBILE DATA MESS"
