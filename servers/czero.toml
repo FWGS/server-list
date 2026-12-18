@@ -3,3 +3,9 @@ address  = "89.221.220.61:27018"
 contact  = "info@goldsrc.one"
 protocol = 48
 host     = "[GoldSrc.one] CrossPlay (register at discord.goldsrc.one)"
+
+[[server]]
+address  = "199.127.61.135:27019"
+protocol = 48
+contact  = "discord:https://discord.gg/R3Z53hYsba"
+host   = "Boostball [Rocket League] [LevGaming.com]"
