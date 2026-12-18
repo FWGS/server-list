@@ -86,3 +86,9 @@ address  = "195.20.109.104:27015"
 protocol = 48
 contact  = "acrkizzy16@gmail.com"
 host     = "[GB] -|[KCD]|- A Bloody Mess"
+
+[[server]]
+address  = "84.30.105.111:27023"
+protocol = 48
+contact  = "ericdijk74@gmail.com"
+host     = "DutchNeo's WeaponMod Specials | Xash3D"
