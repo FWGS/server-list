@@ -335,6 +335,6 @@ host     = ".::[17]::. ZOMBIE PLAGUE FREE VIP + HOOK SAVE AMMO"
 
 [[server]]
 address  = "based.pt:27015"
-protocol = 49
+protocol = 48
 contact  = "xmpp:bacalhau@based.pt"
 host   = "CLASSIC CS | based.pt"
