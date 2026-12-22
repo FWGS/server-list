@@ -148,6 +148,12 @@ contact = "csnightkillers@gmail.com, discord:gelado710_, discord:hevy7229"
 host = "[NIGHT KILLERS] | ZOMBIE PLAGUE | XP-LEVEL-FPS"
 
 [[server]]
+address = "163.176.42.125:27015"
+protocol = 48 
+contact = "csnightkillers@gmail.com, discord: math_tijolos, discord:gelado710_, discord:hevy7229"
+host = "[NIGHT KILLERS] | ZOMBIE ESCAPE | XP-LEVEL-ASTRA |"
+
+[[server]]
 address  = "131.196.199.248:27015"
 protocol = 48
 contact  = "matheus.rondine@terra.com.br"
