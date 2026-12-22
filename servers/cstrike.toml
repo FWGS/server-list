@@ -375,3 +375,14 @@ protocol = 48
 contact = "t.me/original_leo"
 host = "CSARENA.TJ"
 
+[[server]]
+address  = "199.127.61.135:27018"
+protocol = 48
+contact  = "discord:https://discord.gg/R3Z53hYsba"
+host   = "Boostball [Rocket League] [LevGaming.com]"
+
+[[server]]
+address  = "65.21.193.117:27018"
+protocol = 49
+contact  = "discord:https://discord.gg/R3Z53hYsba"
+host   = "Boostball [Rocket League] [LevGaming.com]"
