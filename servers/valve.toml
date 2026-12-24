@@ -92,3 +92,9 @@ address  = "84.30.105.111:27023"
 protocol = 48
 contact  = "ericdijk74@gmail.com"
 host     = "DutchNeo's WeaponMod Specials | Xash3D"
+
+[[server]]
+address = "51.195.204.215:27015"
+protocol = 49
+contact = "t.me/xashrecode"
+host = "[RE]Cringe HLDM"
