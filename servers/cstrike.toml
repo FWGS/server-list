@@ -386,3 +386,9 @@ address  = "65.21.193.117:27018"
 protocol = 49
 contact  = "discord:https://discord.gg/R3Z53hYsba"
 host   = "Boostball [Rocket League] [LevGaming.com]"
+
+[[server]]
+address  = "87.106.28.176:27015"
+protocol = 48
+contact  = "discord:notsadface"
+host     = "[GNOSIS] Deutschland | Dust2 24/7"
