@@ -100,7 +100,7 @@ contact  = "vladimiro75@gmail.com"
 host     = "[ARG] Counter-Strike 1.6 Server +Bots"
 
 [[server]]
-address  = "5.196.165.2:27015"
+address  = "81.18.48.127:27015"
 protocol = 48
 contact  = "t.me/czarintax"
 host     = "OLD SCHOOL CS"
